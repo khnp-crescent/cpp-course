@@ -54,5 +54,14 @@ int main() {
     cout << s8 << endl;
     s8.clear(); // clear() removes all characters, but the string variable is still there
     cout << s8.length() << endl;
+
+
+    // to check if something exists
+    string s9 {"Hola, World"};
+    if (s9.find("World") != string::npos) {
+        cout << "Yes, found" << endl;
+    } else {
+        cout << "No, not found" << endl;
+    }
     return 0;
 }

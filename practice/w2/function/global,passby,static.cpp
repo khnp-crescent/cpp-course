@@ -56,3 +56,29 @@ void calculate(int x) {
 }
 
 
+/* Guessing Exercise 2
+
+int number = 20;
+
+void mystery(int x) {
+    static int count = 5;
+
+    count += 2;
+    x += count;
+
+    number -= x;
+
+    cout << x << " " << number << " " << count << endl;
+}
+
+int main() {
+    int value = 10;
+
+    mystery(value);
+    mystery(value);
+
+    cout << value << " " << number << endl;
+
+    return 0;
+}
+*/

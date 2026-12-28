@@ -51,7 +51,7 @@ int main() {
 
     cout << "Do you have an additional discount? (Y/N): " << endl;
     cin >> extra;
-    if (extra == "Y") {
+    if (extra == "Y" || extra == "y") {
         cout << "Enter additional discount percentage: " << endl;
         cin >> extraDiscount;
         if (extraDiscount < 0 || extraDiscount > 100) {
